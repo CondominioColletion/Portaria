@@ -64,7 +64,7 @@ const agendaMoradores = {
 "Collection143": { pin: "8493", moradores: [{ nome: "BRUNA ALARCON ZAMBELLI", tel: "11973227322" }, { nome: "MARCIO URZE ZAMBELLI", tel: "11976200078" }] },
 "Collection144": { pin: "9504", moradores: [{ nome: "ROBERTA ZENI", tel: "11982388471" }] },
 "Collection151": { pin: "1615", moradores: [{ nome: "SIMON CALCIN", tel: "11947097775" }] },
-"Collection152": { pin: "2726", moradores: [{ nome: "VANESSA POLASTRO", tel: "11939457781" }] },
+"Collection152": { pin: "2726", moradores: [{ nome: "VANESSA POLASTRO", tel: "11933107781" }] },
 "Collection153": { pin: "3837", moradores: [{ nome: "GUSTAVO DO AMARAL", tel: "11999196921" }] },
 "Collection154": { pin: "4948", moradores: [{ nome: "JEFERSON SOUZA", tel: "11983084978" }] },
 "Collection161": { pin: "5059", moradores: [{ nome: "ELIO LOURENCO BOLZANI", tel: "11993498037" }] },
