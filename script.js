@@ -23,7 +23,7 @@ const agendaMoradores = {
 "Collection42": { pin: "4906", moradores: [{ nome: "ALICE KAUFFMANN", tel: "11985444341" }, { nome: "EDUARDO KAUFFMANN", tel: "11985444341" }, { nome: "KATIA KAUFFMANN", tel: "11986155184" }, { nome: "LORENA KAUFFMANN", tel: "11985444341" }] },
 "Collection43": { pin: "5127", moradores: [{ nome: "ENZO MARTINS", tel: "11984946664" }, { nome: "HIAGO VALENTE", tel: "11984946664" }, { nome: "JEFERSON PROENÇA", tel: "11984946664" }, { nome: "RUBIANA MARTINS", tel: "11984946664" }] },
 "Collection44": { pin: "6380", moradores: [{ nome: "ADRIANO DE OLIVEIRA FRANCISCO", tel: "11934190011" }, { nome: "FRANCISCO JACOME OLIVEIRA", tel: "11934190011" }, { nome: "ISABELA BORELLO FRANCISCO", tel: "11934190011" }, { nome: "PEDRO BORELLO FRANCISCO", tel: "11934190011" }] },
-"Collection51": { pin: "7492", moradores: [{ nome: "RENATO QUIDIQUIMO", tel: "11948558000" }] },
+"Collection51": { pin: "7352", moradores: [{ nome: "ANA MARIA", tel: "11967151354" }, { nome: "DALTON", tel: "11954424187" }] },
 "Collection52": { pin: "3572", moradores: [{ nome: "TATIANE SACHET", tel: "11982230034" }, { nome: "THIAGO SACHET", tel: "11942229753" }] },
 "Collection53": { pin: "8531", moradores: [{ nome: "EDGAR ALMEIDA", tel: "11967627311" }, { nome: "RODRIGUES MONTEIRO", tel: "15981417857" }, { nome: "BERENICE FRANCO", tel: "11980306352" }] },
 "Collection54": { pin: "9640", moradores: [{ nome: "CRISTINA DRAGO", tel: "11949768974" }] },
